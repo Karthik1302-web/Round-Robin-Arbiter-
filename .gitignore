@@ -1,1 +1,18 @@
+# Icarus Verilog
+*.vvp
+*.out
+a.out
+
+# Waveforms
 *.vcd
+*.fst
+
+# Simulator logs
+*.log
+
+# Editor / OS files
+.vscode/
+.idea/
+*.swp
+*.swo
+Thumbs.db
